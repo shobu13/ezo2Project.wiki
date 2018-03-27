@@ -4,7 +4,11 @@ Ce dossier contient les modules et ressources néscéssaire au fonctionnement de
 * templates : contient les templates HTML des view et des widgets.
   * blog : templates HTML
   * widgets
-* admin.py : fichier de configuration de l'interface d'administration lié au blog, configuration des modèles modifiables et des champs correspondant.
+* admin.py : module de configuration de l'interface d'administration lié au blog, configuration des modèles modifiables et des champs correspondant.
+* apps.py : mopdule de configuration de l'application
+* forms.py : module contenant les formulaires Django
+* models.py : module contenant les différent modèles de donnés.
+* tests.py : fichier des tests unitaires \(?\)
 
 
 
