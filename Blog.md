@@ -9,7 +9,7 @@ Elle se compose de 4 applications distinctes :
 
 # modules et dossier de la racine :
 
-* blog : dossier contenant les modules et ressources néscéssaire au fonctionnement de l'application éponyme.
+* [blog ](https://github.com/shobu13/ezo2Project/wiki/Folder_Blog): dossier contenant les modules et ressources néscéssaire au fonctionnement de l'application éponyme.
 * core : dossier contenant les modules et ressources néscéssaire au fonctionnement de l'application éponyme.
 * ezo2 : fichiers de configuration globaux
 * static : dossier contenant les ressources communes au fonctionnement de l'application.
