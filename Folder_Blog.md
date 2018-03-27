@@ -4,6 +4,7 @@ Ce dossier contient les modules et ressources néscéssaire au fonctionnement de
 * templates : contient les templates HTML des view et des widgets.
   * blog : templates HTML
   * widgets
-* 
+* admin.py 
+
 
 
