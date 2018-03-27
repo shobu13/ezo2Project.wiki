@@ -9,6 +9,7 @@ Ce dossier contient les modules et ressources néscéssaire au fonctionnement de
 * forms.py : module contenant les formulaires Django
 * models.py : module contenant les différent modèles de donnés.
 * tests.py : fichier des tests unitaires \(?\)
+* urls.py : fichier contenant les routages d'url lié à l'application blog
 
 
 
