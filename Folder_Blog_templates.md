@@ -7,6 +7,7 @@ Sauf information contraire, les pages utilisent le template **baseBlog.html **po
   * Le module d'affichage des articles, composé d'une condition et d'une boucle For, chaque article étant composé d'une image header, d'un titre, d'un contenu limité à 40 mots, d'un bouton 'lire plus' renvoyant vers la view 'lire', ainsi que sa date de parution et son auteur.
   * le module de pagination : comprend de bouton pouvant être activé/désactivé grace à une variable et appellant chaqu'un la page articleListe en incrémentant ou décrementant l'index de la page actuel. Chaque bouton renvoie le numéro de page, les mot clé actuel ainsi que la catégorie sélectionnée.
   * Module de recherche : c'est un formulaire renvoyant par la méthode POST une liste de mot clé utilisé pour filtrer les posts ainsi que la catégorie sélectionnée. La page actuelle est remis à 0.
+  * 
 
 
 
