@@ -1,10 +1,14 @@
-Ce projet vise à fournir un site web à la communauté d'Ezo2, il sera à terme composé de 3 application : 
+Ce projet vise à fournir un site web à la communauté d'Ezo2, il sera à terme composé de 3 application :
+
 * Un blog visant à promouvoir la sous-culture japonaise ainsi que divers articles en lien avec l'idéologie de la communauté.
 * Une galerie permettant aux artistes de la communauté d'afficher leur œuvres dans un cadre libre.
 * D'une application d'écriture/partage permettant aux écrivains de partager leur fanfics et leurs nouvelles.
 
-Le blog.
+Le site web est coder en utilisant **Django** pour la partie back-end et **Bootstrap **pour la partie front-end
+
+[Le blog.](https://github.com/shobu13/ezo2Project/wiki/Blog)
 
 La galerie.
 
 Le site d’écriture.
+
