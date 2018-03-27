@@ -10,6 +10,8 @@ Ce dossier contient les modules et ressources néscéssaire au fonctionnement de
 * models.py : module contenant les différent modèles de donnés.
 * tests.py : fichier des tests unitaires \(?\)
 * urls.py : fichier contenant les routages d'url lié à l'application blog
+* views.py : contient les différentes views qui composent l'application.
+* widgets.py : contient les widgets personalisé de l'application.
 
 
 
