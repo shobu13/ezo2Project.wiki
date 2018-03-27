@@ -7,8 +7,6 @@ Elle se compose de 4 applications distinctes :
 * Gallerie : Une application où les dessinateurs pourrons poster leurs oeuvres sous licence libre et sans pub.
 * Écriture : Une application permettant aux écrivain de poster leur création comme précédement.
 
-
-
 # modules et dossier de la racine :
 
 * blog : dossier contenant les modules et ressources néscéssaire au fonctionnement de l'application éponyme.
