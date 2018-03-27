@@ -1,7 +1,7 @@
 Ce dossier contient les modules et ressources néscéssaire au fonctionnement de l'application blog. Il possède ses templates propres pour les widget et les views.
 
 * migrations : contient l'historique des migrations effectué sur la base de donnée.
-* templates : contient les templates HTML des view et des widgets.
+* [templates ](https://github.com/shobu13/ezo2Project/wiki/Folder_Blog_templates): contient les templates HTML des view et des widgets.
   * blog : templates HTML
   * widgets
 * admin.py : module de configuration de l'interface d'administration lié au blog, configuration des modèles modifiables et des champs correspondant.
