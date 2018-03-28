@@ -4,6 +4,7 @@ Ce module vise à définir les Modèles modifiable dans la section administrateu
 
 * django.contrib.admin : objet de django assurant la gestion de l'interface administrateur.
 * django.utils.text.Truncator : fonction permettant de tronquer un texte à un certain nombre de caractère
+* blog.models.Categorie\|blog.models.Article : importe les modèles Categorie et Article depuis le module models.py
 
 
 
