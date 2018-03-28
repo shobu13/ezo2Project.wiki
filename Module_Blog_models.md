@@ -19,6 +19,7 @@
     * type : SlugField
     * max\_length : 100
   * auteur : permet de contenir le nom de l'auteur de l'article, taille maximal de 42 caractères.
+    * type : CharField
     * max\_length : 42
   * contenu : stock le contenu de chaque article, ne possède pas de taille maximal.
 
