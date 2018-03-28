@@ -23,6 +23,7 @@
     * max\_length : 42
   * contenu : stock le contenu de chaque article, ne possède pas de taille maximal.
     * type : TextField
+  * 
 
 
 
