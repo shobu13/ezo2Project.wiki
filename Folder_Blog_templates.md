@@ -8,6 +8,9 @@ Sauf information contraire, les pages utilisent le template **baseBlog.html **po
   * le module de pagination : comprend de bouton pouvant être activé/désactivé grace à une variable et appellant chaqu'un la page articleListe en incrémentant ou décrementant l'index de la page actuel. Chaque bouton renvoie le numéro de page, les mot clé actuel ainsi que la catégorie sélectionnée.
   * Module de recherche : c'est un formulaire renvoyant par la méthode POST une liste de mot clé utilisé pour filtrer les posts ainsi que la catégorie sélectionnée. La page actuelle est remis à 0.
   * Module de filtrage par catégorie : Ce module est dynamique et permet de sélectionner une catagorie pour filtrer les post. Une ligne est à part en haut et permet de réinitialiser les filtres. Le module se compose de 3 boucles parcourant un tableau de catégorie, chaque sous tableau comprenant 2 sous tableau, eu même comprenant 3 catégories. Cela permet d'avoir 2 colonnes de 3 catégorie, répétable autant de fois que néscéssaire. Chaque catégorie est un lien renvoyant la catégorie choisie, les mot clé actuels et un index de page égal à 0.
+* baseBlog.html : Page de base pour les autrse pages du blog, elle est constitué de **block Django** servant à définir les parties éditables par l'utilisateur. Elle contient la **barre de navigation** des pages, les lien vers les fichiers **CSS commun**, le **footer **et les lien vers les fichiers **javascript**.
+  * bloc titre : permet de définir le titre de la page
+  * bloc contenu : Définis le contenu de la page qui se situera entre la barre de navigation et le footer.
 
 
 
