@@ -32,7 +32,15 @@
 
     * verbose\_name : _date de parution_
 
-  * 
+  * header : stock l'url de l'header de chaque article, si aucun header n'est précisé, celui par défaut sera une image indiquant les dimention du header.
+
+    * upload\_to : _upload/_
+
+    * null : False
+
+    * blank : True
+
+    * default : _750x300.png_
 
 
 
