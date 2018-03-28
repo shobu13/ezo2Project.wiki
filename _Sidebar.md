@@ -1,6 +1,6 @@
 [acceuil](https://github.com/shobu13/ezo2Project/wiki)
 
-[website](https://github.com/shobu13/ezo2Project/wiki/Ezo2-website)
+### documentation
 
 * [blog](https://github.com/shobu13/ezo2Project/wiki/Blog)
   * template
