@@ -46,6 +46,8 @@
 
   * categorie : clé étrangère en référence au modèle Categorie, référence la catégorie de chaque article.
 
+    * Type : 
+
     * en référence à : Categorie
 
     * on\_delete : models.PROTECT
