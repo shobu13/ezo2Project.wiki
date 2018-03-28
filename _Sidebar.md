@@ -8,7 +8,7 @@
   * [forms.py](https://github.com/shobu13/ezo2Project/wiki/Module_blog_forms)
   * [models.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_models)
   * [tests.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_tests)
-  * urls.py
+  * [urls.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_urls)
 
 
 
