@@ -46,7 +46,7 @@
 
   * categorie : clé étrangère en référence au modèle Categorie, référence la catégorie de chaque article.
 
-    * Type : 
+    * Type : ForeignKey
 
     * en référence à : Categorie
 
