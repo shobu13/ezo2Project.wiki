@@ -6,9 +6,7 @@ Ce projet vise à fournir un site web à la communauté d'Ezo2, il sera à terme
 
 Le site web est coder en utilisant **Django** pour la partie back-end et **Bootstrap **pour la partie front-end
 
-[Le blog.](https://github.com/shobu13/ezo2Project/wiki/Blog)
+#### [documentation](https://github.com/shobu13/ezo2Project/wiki/website)
 
-La galerie.
 
-Le site d’écriture.
 
