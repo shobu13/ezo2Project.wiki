@@ -11,6 +11,8 @@ Sauf information contraire, les pages utilisent le template **baseBlog.html **po
 * baseBlog.html : Page de base pour les autrse pages du blog, elle est constitué de **block Django** servant à définir les parties éditables par l'utilisateur. Elle contient la **barre de navigation** des pages, les lien vers les fichiers **CSS commun**, le **footer **et les lien vers les fichiers **javascript**.
   * bloc titre : permet de définir le titre de la page
   * bloc contenu : Définis le contenu de la page qui se situera entre la barre de navigation et le footer.
+* index.html : page d'acceuil de l'application **Blog, **cette page est constituée d'un seul module.
+  * main content : Ce module permet d'afficher les 4 articles les plus réçents, il est composer d'une boucle **For **parcourant une liste envoyée par la vue. Chaque article est composé d'un titre, d'un résumer du contenu limité à 80 caractères, de son auteur et de sa date de parution. Le clic sur un article renvoie vers la vue **'lire'** avec l'**id de l'article** et son **slug**.
 
 
 
