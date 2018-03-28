@@ -22,6 +22,7 @@ Ce module vise à définir les Modèles modifiable dans la section administrateu
     * Contenu de l'article :
       * description : _le formulaire accepte les balises html_
       * champs : **contenu**
+  * 
 
 
 
