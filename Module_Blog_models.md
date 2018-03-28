@@ -23,7 +23,13 @@
     * max\_length : 42
   * contenu : stock le contenu de chaque article, ne possède pas de taille maximal.
     * type : TextField
-  * 
+  * date : stock la date de création de l"article, peut ne pas être remplie car remplie automatiquement avec la date de création de l'objet. Contient aussi l'heure.
+
+    * type : DateTimeField
+
+    * default : timezone.now
+
+    * verbose\_name : _date de parution_
 
 
 
