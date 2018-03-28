@@ -3,8 +3,8 @@
 ### [documentation](https://github.com/shobu13/ezo2Project/wiki/website)
 
 * [blog](https://github.com/shobu13/ezo2Project/wiki/Blog)
-  * template
-  * admin.py
+  * [template](https://github.com/shobu13/ezo2Project/wiki/Folder_Blog_templates)
+  * [admin.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_admin)
 
 
 
