@@ -34,6 +34,8 @@
 
   * header : stock l'url de l'header de chaque article, si aucun header n'est précisé, celui par défaut sera une image indiquant les dimention du header.
 
+    * Type : ImageField
+
     * upload\_to : _upload/_
 
     * null : False
@@ -47,6 +49,18 @@
     * en référence à : Categorie
 
     * on\_delete : models.PROTECT
+
+  * class Meta : sous classe du modèle, définis divers information sur son comportement général.
+
+    * return : self.titre
+
+* Categorie : ce modèle permet le stockage des différente catégorie d'article sur le blog.
+
+  * nom : défini le nom de la catégorie, longueur max de 30 caractères
+
+    * type : CharField
+
+    * max\_length : 30
 
 
 
