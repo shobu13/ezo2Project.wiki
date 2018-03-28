@@ -6,6 +6,7 @@
 # Class :
 
 * Article : Ce modèle permet le stockage des articles du blog, il se compose de différent champs :
+
   * titre : permet de stocker le titre de chaque article, d'une longueure de 100 caractère maximum.
     * type : CharField
     * max\_length : 100
@@ -30,6 +31,8 @@
     * default : timezone.now
 
     * verbose\_name : _date de parution_
+
+  * 
 
 
 
