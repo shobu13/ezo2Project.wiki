@@ -52,7 +52,7 @@
 
     * on\_delete : models.PROTECT
 
-  * class Meta : sous classe du modèle, définis divers information sur son comportement général.
+  * class Meta : sous classe du modèle, définis diverse information sur son comportement général.
 
     * return : self.titre
 
@@ -63,6 +63,10 @@
     * type : CharField
 
     * max\_length : 30
+
+  * class Meta : sous classe du modèle, définis diverse informations sur son comportment général.
+
+    * return : self.nom
 
 
 
