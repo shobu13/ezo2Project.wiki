@@ -22,7 +22,13 @@ Ce module vise à définir les Modèles modifiable dans la section administrateu
     * Contenu de l'article :
       * description : _le formulaire accepte les balises html_
       * champs : **contenu**
-  * 
+  * colonne personalisé : 
+
+    * apercu\_contenu : 
+
+      * paramètre : **article**
+
+      * renvoie une troncature à 40 mot du contenu de l'article.
 
 
 
