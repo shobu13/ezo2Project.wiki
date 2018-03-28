@@ -13,6 +13,8 @@ Sauf information contraire, les pages utilisent le template **baseBlog.html **po
   * bloc contenu : Définis le contenu de la page qui se situera entre la barre de navigation et le footer.
 * index.html : page d'acceuil de l'application **Blog**, cette page est constituée d'un seul module.
   * main content : Ce module permet d'afficher les 4 articles les plus réçents, il est composer d'une boucle **For** parcourant une liste envoyée par la vue. Chaque article est composé d'un titre, d'un résumer du contenu limité à 80 caractères, de son auteur et de sa date de parution. Le clic sur un article renvoie vers la vue **'lire'** avec l'**id de l'article** et son **slug**.
+* post.html : Cette page sert à afficher le contenu d'un post, elle contient un module en plus du header. Les informations de l'article sont inscrite dans le header, ce dernier contient une image de fond, le titre de l'article, un sous titre éventuel, son auteur et sa date de parution.
+  * post content : affiche le contenu de l'aticle avec une génération automatique des balise **&lt;br/&gt;**.
 
 
 
