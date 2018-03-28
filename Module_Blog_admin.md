@@ -9,6 +9,7 @@ Ce module vise à définir les Modèles modifiable dans la section administrateu
 # Class :
 
 * ArticleAdmin : Cette class hérite de la class admin.ModelAdmin, elle défini les champs modifiable et la présentation de ces derniers dans l'interface d'administration. Elle possède une fonction **apercu\_contenu **permettant d'ajouter une colonne personalisée.
+
   * champs afficher : **titre**, **auteur**, **date**, **categorie**, **apercu\_contenu**, **slug**, **header**
   * champs remplit automatiquement : **slug **en fonction de **titre**
   * liste des filtres applicable :**auteur**, **categorie**
@@ -22,11 +23,13 @@ Ce module vise à définir les Modèles modifiable dans la section administrateu
     * Contenu de l'article :
       * description : _le formulaire accepte les balises html_
       * champs : **contenu**
-  * colonne personalisé : 
+  * colonne personalisé :
 
-    * apercu\_contenu : 
+    * apercu\_contenu :
 
       * paramètre : **article**
+
+      * description : _Aperçu du contenu_
 
       * renvoie une troncature à 40 mot du contenu de l'article.
 
