@@ -5,7 +5,7 @@
 
 # Class :
 
-* ##### Article : Ce modèle permet le stockage des articles du blog, il se compose de différent champs :
+* ### Article : Ce modèle permet le stockage des articles du blog, il se compose de différent champs :
 
   * titre : permet de stocker le titre de chaque article, d'une longueure de 100 caractère maximum.
     * type : CharField
@@ -55,7 +55,7 @@
   * class Meta : sous classe du modèle, définis diverse information sur son comportement général.
 
     * return : self.titre
-* ##### Categorie : ce modèle permet le stockage des différente catégorie d'article sur le blog.
+* ### Categorie : ce modèle permet le stockage des différente catégorie d'article sur le blog.
 
   * nom : défini le nom de la catégorie, longueur max de 30 caractères
 
