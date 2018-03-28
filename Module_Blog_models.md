@@ -42,5 +42,11 @@
 
     * default : _750x300.png_
 
+  * categorie : clé étrangère en référence au modèle Categorie, référence la catégorie de chaque article.
+
+    * en référence à : Categorie
+
+    * on\_delete : models.PROTECT
+
 
 
