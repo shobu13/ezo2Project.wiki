@@ -1,2 +1,9 @@
 Ce module vise à définir les Modèles modifiable dans la section administrateur ainsi que les champs modifiable de ces derniers. Il permet aussi de définir une présentation générale pour les champs de modification.
 
+# Dépendances :
+
+* django.contrib.admin : objet de django assurant la gestion de l'interface administrateur.
+* django.utils.text.Truncator : fonction permettant de tronquer un texte à un certain nombre de caractère
+
+
+
