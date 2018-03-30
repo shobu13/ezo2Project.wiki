@@ -7,7 +7,9 @@ Ce module contient les views néscéssaire au traitement des donnée et à l'aff
   * redirect : fonction permettant de rediriger l'utilisateur vers une autre view.
   * get\_object\_or\_404 : fonction permettant de récupérer une instance d'un modèle et de renvoyer une erreur 404 en cas d'échec.
 * django.http.Http404 : fonction permettant de renvoyer une ereur 404
-* datetime.datetime : fonction permettant
+* blog.models : 
+  * Article : Modèle Article permettant de stocker les différents articles du blog.
+  * Categorie : Modèle Categorie permettant de stocker les différentes catégorie d'article du blog.
 
 
 
