@@ -25,6 +25,8 @@ Ce module sert au routage des url vers les vues relative au blog.
     * page : entier, indique l'index que l'on souhaire obtenir dans la liste d'article. La liste est composé d'une ou plusieur sous liste contenant chaqu'une jusqu'à 4 article, chaque sous liste représentant une page de 4 articles \(ou moins\).
     * keywords : mot ou phrase utilisé pour filtrer les articles. Par défaut égal à _null_.
     * selectedCat : catégorie utilisée pour filtrer les articles, par défaut égal à _null_.
+  * view : articleListe
+  * name : articleListe
 
 
 
