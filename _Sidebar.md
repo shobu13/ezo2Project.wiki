@@ -9,6 +9,7 @@
   * [models.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_models)
   * [tests.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_tests)
   * [urls.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_urls)
+  * views.py
 
 
 
