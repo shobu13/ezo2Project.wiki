@@ -27,6 +27,7 @@ Ce module sert au routage des url vers les vues relative au blog.
     * selectedCat : catégorie utilisée pour filtrer les articles, par défaut égal à _null_.
   * view : articleListe
   * name : articleListe
+* blog
 
 
 
