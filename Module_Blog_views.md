@@ -15,6 +15,7 @@ Ce module contient les views néscéssaire au traitement des donnée et à l'aff
   * ArticleForm : formulaire d'entréen de nouvel article.
 * shobu.slugGenerator : fonction permettant de créer un slug à partire d'une chaîne de caractère.
 * globalVar : Fichier de variable globales contenant divers information du site, comme le nom.
+* django.db.models.Q : fonction permettant des filtres plus avancé dans les requète de modèles.
 
 
 
