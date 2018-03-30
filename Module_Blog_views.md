@@ -38,7 +38,7 @@ sauf indication contraire, toutes les views prennent un paramètre **request**
     * **keywords** : liste de mots clé utilisés pour le filtrage des articles
     * **selectedCat** : catégorie utilisée pour le fitrage des articles
   * output :
-    * 'categorieListe':**categorieListe**
+    * 'categorieListe':**categorieListe** : liste des catégories existante sur le blog
     * 'global':**globals\(\)**
     * 'articleListe':**articleListe\[page\]** : renvoie une chaîne vide si aucun artile n'a été trouvé.
     * 'page':**page**
