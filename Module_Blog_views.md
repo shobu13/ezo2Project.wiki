@@ -46,6 +46,9 @@ sauf indication contraire, toutes les views prennent un paramètre **request**
     * _'newDisable'_:**new** : vaut _'disable_' si l'utilisateur est sur la dernière page d'article
     * _'keywords'_:**keywords** : vaut _'null'_ par défaut
     * _'selectedCat'_:**selectedCat** : vaut _'null'_ par défaut
+* a\_propos : affiche vers la page 'à propos' du site, renvoie les variables globales.
+  * output : 
+    * _'global'_:**globals\(\)**
 
 
 
