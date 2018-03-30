@@ -8,19 +8,19 @@ Ce module sert au routage des url vers les vues relative au blog.
 
 # URL Patterns
 
-* /blog : renvoie vers la view affichant la page d'acceuil de l'application blog.
+* **/blog** : renvoie vers la view affichant la page d'acceuil de l'application blog.
   * view : **home**
   * name : _blog_
-* blog/article/&lt;int:id&gt;-&lt;slug:slug&gt;: renvoie vers la view affichant un article en particulier, prend en paramètre l'**id** de l'article et son **slug**.
+* **blog/article/&lt;int:id&gt;-&lt;slug:slug&gt;**: renvoie vers la view affichant un article en particulier, prend en paramètre l'**id** de l'article et son **slug**.
   * paramètres : 
     * id : entier, identifie chaque article par un numéro unique autoincrémentiel
     * slug : titre de l'article avec ponctuation remplaçée par des tiret.
   * view : **lire**
   * name : _lire_
-* blog/articleliste : renvoie vers la view affichant la liste des articles par ordre de parution, initialise les mot  clé et la catégorie à _null_ et la page à 0.
+* **blog/articleliste** : renvoie vers la view affichant la liste des articles par ordre de parution, initialise les mot  clé et la catégorie à _null_ et la page à 0.
   * view : articleListe
   * name : _articleListe_
-* blog/articleliste/&lt;int:page&gt;/&lt;str:keywords&gt;/&lt;str:selectedCat&gt; : renvoie vers la view affichant la liste des articles par ordre de parution, en précissant la page à laquelle l'on accède ainsi que les mot utilisé pour le filtrage ainsi que la catégorie.
+* **blog/articleliste/&lt;int:page&gt;/&lt;str:keywords&gt;/&lt;str:selectedCat&gt;** : renvoie vers la view affichant la liste des articles par ordre de parution, en précissant la page à laquelle l'on accède ainsi que les mot utilisé pour le filtrage ainsi que la catégorie.
   * paramètres :
     * page : entier, indique l'index que l'on souhaire obtenir dans la liste d'article. La liste est composé d'une ou plusieur sous liste contenant chaqu'une jusqu'à 4 article, chaque sous liste représentant une page de 4 articles \(ou moins\).
     * keywords : mot ou phrase utilisé pour filtrer les articles. Par défaut égal à _null_.
