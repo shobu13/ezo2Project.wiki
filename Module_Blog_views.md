@@ -41,7 +41,7 @@ sauf indication contraire, toutes les views prennent un paramètre **request**
     * 'categorieListe':**categorieListe** : liste des catégories existante sur le blog
     * 'global':**globals\(\)**
     * 'articleListe':**articleListe\[page\]** : renvoie une chaîne vide si aucun artile n'a été trouvé.
-    * 'page':**page**
+    * 'page':**page** : page actuelle, vaut -1 si aucun article n'a été trouvé.
     * 'oldDisable':**old**
     * 'newDisable':**new**
     * 'keywords':**keywords**
