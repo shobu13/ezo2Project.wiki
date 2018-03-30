@@ -17,7 +17,11 @@ Ce module contient les views néscéssaire au traitement des donnée et à l'aff
 * globalVar : Fichier de variable globales contenant divers information du site, comme le nom.
 * django.db.models.Q : fonction permettant des filtres plus avancé dans les requète de modèles.
 
-# Views : 
+# Views :
 
 sauf indication contraire, toutes les views prennent un paramètre **request**
+
+* **home** : view utilisé pour afficher la page d'acceuil, elle renvoie la liste des 4 derniers articles ainsi que les varaibles globales de la page.
+
+
 
