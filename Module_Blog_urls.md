@@ -8,7 +8,7 @@ Ce module sert au routage des url vers les vues relative au blog.
 
 # URL Patterns
 
-* /_blog_ : renvoie vers la view affichant la page d'acceuil de l'application blog.
+* /blog : renvoie vers la view affichant la page d'acceuil de l'application blog.
   * view : **home**
   * name : _blog_
 * blog/article/&lt;int:id&gt;-&lt;slug:slug&gt;: renvoie vers la view affichant un article en particulier, prend en paramètre l'**id** de l'article et son **slug**.
