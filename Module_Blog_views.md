@@ -21,7 +21,7 @@ Ce module contient les views néscéssaire au traitement des donnée et à l'aff
 
 sauf indication contraire, toutes les views prennent un paramètre **request**
 
-* **home** : view utilisé pour afficher la page d'acceuil, elle renvoie la liste des 4 derniers articles ainsi que les varaibles globales de la page.
+* **home** : view utilisé pour afficher la page d'acceuil, elle renvoie la liste des 4 derniers articles ainsi que les variables globales de la page.
 
 
 
