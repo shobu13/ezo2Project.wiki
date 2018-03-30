@@ -23,8 +23,8 @@ Ce module sert au routage des url vers les vues relative au blog.
 * blog/articleliste/&lt;int:page&gt;/&lt;str:keywords&gt;/&lt;str:selectedCat&gt; : renvoie vers la view affichant la liste des articles par ordre de parution, en précissant la page à laquelle l'on accède ainsi que les mot utilisé pour le filtrage ainsi que la catégorie.
   * paramètres :
     * page : entier, indique l'index que l'on souhaire obtenir dans la liste d'article. La liste est composé d'une ou plusieur sous liste contenant chaqu'une jusqu'à 4 article, chaque sous liste représentant une page de 4 articles \(ou moins\).
-    * keywords : 
-    * selectedCat : 
+    * keywords : mot ou phrase utilisé pour filtrer les articles. Par défaut égal à _null_.
+    * selectedCat : catégorie utilisée pour filtrer les articles, par défaut égal à _null_.
 
 
 
