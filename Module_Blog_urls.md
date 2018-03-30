@@ -17,6 +17,7 @@ Ce module sert au routage des url vers les vues relative au blog.
     * slug : titre de l'article avec ponctuation remplaçée par des tiret.
   * view : **lire**
   * name : _lire_
+* blog/articleliste : renvoie vers la view affichant la liste des articles par ordre de parution, initialise les mot  clé et la catégorie à _null._
 
 
 
