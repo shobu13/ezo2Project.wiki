@@ -23,8 +23,29 @@ sauf indication contraire, toutes les views prennent un paramètre **request**
 
 * **home** : view utilisé pour afficher la page d'acceuil, elle renvoie la liste des 4 derniers articles ainsi que les variables globales de la page.
   * output : 
-    * 'articleList':articleList
-    * 'global':globals\(\)
+    * 'articleList':**articleList**
+    * 'global':**globals\(\)**
+* **lire** : view utilisé pour afficher le contenu d'un article. Prend en paramètre l'**id** et le **slug** de l'article à afficher. Renvoie une instance du Modèle article correspondant à l'article demander ainsique les variables globales de la page.
+  * input :
+    * **id** : id de l'article à afficher
+    * **slug** : slug de l'article à afficher
+  * output :
+    * 'article':**article**
+    * 'global':**globals\(\)**
+* articleListe : view utilisé pour afficher la liste de tout les articles par ordre de parution et/ou filtrage. Prend en  paarmètre l'index de la liste d'article à afficher, les mot clé de filtrage et la catégorie de filtrage. Renvoie la liste des articles correspondant à la requète, les variables globales de la page \(dans le cas où des articles correspondent à la requète, sinon une chaîne vide\), l'index de la page courante \(-1 si aucun article trouvé\) l'état du bouton pour voir les articles plus vieux, l'état du bouton pour voir les article plus récent, la liste des mot clé de la recherche et la catégorie sélectionnée.
+  * input :
+    * **page** : index de la page actuel, correspond à la sous liste d'article à renvoyer.
+    * **keywords** : liste de mots clé utilisés pour le filtrage des articles
+    * **selectedCat** : catégorie utilisée pour le fitrage des articles
+  * output :
+    * 'categorieListe':**categorieListe**
+    * 'global':**globals\(\)**
+    * 'articleListe':**articleListe\[page\]** : renvoie une chaîne vide si aucun artile n'a été trouvé.
+    * 'page':**page**
+    * 'oldDisable':**old**
+    * 'newDisable':**new**
+    * 'keywords':**keywords**
+    * 'selectedCat':**selectedCat**
 
 
 
