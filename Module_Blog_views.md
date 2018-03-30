@@ -10,6 +10,10 @@ Ce module contient les views néscéssaire au traitement des donnée et à l'aff
 * blog.models : 
   * Article : Modèle Article permettant de stocker les différents articles du blog.
   * Categorie : Modèle Categorie permettant de stocker les différentes catégorie d'article du blog.
+* blog.forms : 
+  * ContactForm : formulaire de contact
+  * ArticleForm : formulaire d'entréen de nouvel article.
+* shobu.slugGenerator : fonction permettant de créer un slug à partire d'une chaîne de caractère.
 
 
 
