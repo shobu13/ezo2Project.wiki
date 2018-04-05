@@ -10,6 +10,16 @@
   * [tests.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_tests)
   * [urls.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_urls)
   * [views.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_views)
+* core
+  * template
+
+  * urls.py
+  * views.py
+* ezo2
+* static
+* templates
+* manage.py
+* shobu.py
 
 
 
