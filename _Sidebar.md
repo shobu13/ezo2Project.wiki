@@ -4,6 +4,7 @@
 
 * [blog](https://github.com/shobu13/ezo2Project/wiki/Folder_Blog)
   * [template](https://github.com/shobu13/ezo2Project/wiki/Folder_Blog_templates)
+  * static
   * [admin.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_admin)
   * [forms.py](https://github.com/shobu13/ezo2Project/wiki/Module_blog_forms)
   * [models.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_models)
