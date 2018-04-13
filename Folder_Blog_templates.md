@@ -3,6 +3,9 @@
 Sauf information contraire, les pages utilisent le template **baseBlog.html **pour afficher la base de navigation, le footer et autres données communes.
 
 * about.html : Cette page affiche les informations lié à la communauté, ainsi qu'à ses membres. Elle est pour le moment codée en dur. elle est composé d'un header comprenant une image de fond, un titre et un sous titre. Puis de plusieurs paragraphe explicatifs.
+
+
+
 * articleListe.html : Cette page est dynamique, elle permet d'afficher 4 articles en même temps et de changer les articles afficher en cliquand sur 2 boutons en allant des plus récent au plus anciens. Elle comporte 4 modules : 
   * Le module d'affichage des articles, composé d'une condition et d'une boucle For, chaque article étant composé d'une image header, d'un titre, d'un contenu limité à 40 mots, d'un bouton 'lire plus' renvoyant vers la view 'lire', ainsi que sa date de parution et son auteur.
   * le module de pagination : comprend de bouton pouvant être activé/désactivé grace à une variable et appellant chaqu'un la page articleListe en incrémentant ou décrementant l'index de la page actuel. Chaque bouton renvoie le numéro de page, les mot clé actuel ainsi que la catégorie sélectionnée.
