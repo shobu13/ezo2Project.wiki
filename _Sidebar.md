@@ -12,6 +12,10 @@
   * [urls.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_urls)
   * [views.py](https://github.com/shobu13/ezo2Project/wiki/Module_Blog_views)
 * [core](https://github.com/shobu13/ezo2Project/wiki/Folder_Core)
+* ezo2
+  * settings.py
+  * urls.py
+  * wsgi.py
 * [static](https://github.com/shobu13/ezo2Project/wiki/Folder_Static)
 * [templates](https://github.com/shobu13/ezo2Project/wiki/Folder_Templates)
 * [manage.py](https://github.com/shobu13/ezo2Project/wiki/Module_manage)
